@@ -1,0 +1,708 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>flux</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260524175404OKSQKD</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260524175404O4Q4NP</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>PRODUCTO FINAL</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>COMPETENCIA DIGITAL DOCENTE NIVEL B2</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Antonio Luis Puche Lorente</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Situación de aprendizaje dirigida a alumnado de 2.º de Bachillerato para trabajar contenidos de Geografía de España mediante metodologías activas y herramientas digitales.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>flux</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1779636592809</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>01aaeb6d-00a7-4a6b-906c-7cdb8e4b48f1</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>DESCRIPCIÓN DEL PROYECTO</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>DESCRIPCIÓN DEL PROYECTO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>DESCRIPCIÓN DEL PROYECTO</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>01aaeb6d-00a7-4a6b-906c-7cdb8e4b48f1</odePageId>
+      <odeBlockId>block-1779623239548-h2a5w03z8</odeBlockId>
+      <blockName>DESCRIPCIÓN DEL PROYECTO</blockName>
+      <iconName>draw</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>01aaeb6d-00a7-4a6b-906c-7cdb8e4b48f1</odePageId>
+          <odeBlockId>block-1779623239548-h2a5w03z8</odeBlockId>
+          <odeIdeviceId>idevice-1779623239546-eahlxsd4k</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://docs.google.com/document/d/19UeElDHoviT4rb5DeeOzOEF44amDTjvK9uzrUu8Ev80/edit?usp=sharing" title="">DESCRIPCIÓN DEL PROYECTO</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779623239546-eahlxsd4k","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://docs.google.com/document/d/19UeElDHoviT4rb5DeeOzOEF44amDTjvK9uzrUu8Ev80/edit?usp=sharing\" title=\"\">DESCRIPCIÓN DEL PROYECTO</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>01aaeb6d-00a7-4a6b-906c-7cdb8e4b48f1</odePageId>
+      <odeBlockId>block-1779636398600-xnkw1hch6</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>01aaeb6d-00a7-4a6b-906c-7cdb8e4b48f1</odePageId>
+          <odeBlockId>block-1779636398600-xnkw1hch6</odeBlockId>
+          <odeIdeviceId>idevice-1779636398599-atpqqj666</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">PRODUCTO FINAL</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">-</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">-</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779623388458-mq8ng2l31</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PROTECCIÓN DE DATOS PERSONALES</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PROTECCIÓN DE DATOS PERSONALES</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779623388458-mq8ng2l31</odePageId>
+      <odeBlockId>block-1779623414050-qdhstppto</odeBlockId>
+      <blockName>PROTECCIÓN DE DATOS PERSONALES</blockName>
+      <iconName>observe</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779623388458-mq8ng2l31</odePageId>
+          <odeBlockId>block-1779623414050-qdhstppto</odeBlockId>
+          <odeIdeviceId>idevice-1779623414049-z1oivmd1s</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1779623414049-z1oivmd1s" title="" href="{{context_path}}/content/resources/PROTECCIÓN DE DATOS PERSONALES.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/PROTECCIÓN DE DATOS PERSONALES.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779623414049-z1oivmd1s","img_0":{"img":"{{context_path}}/content/resources/PROTECCIÓN DE DATOS PERSONALES.png","thumbnail":"{{context_path}}/content/resources/PROTECCIÓN DE DATOS PERSONALES.png","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779634232721-6akm99kxn</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>GUÍA DIDÁCTICA </pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DIDÁCTICA </value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779634232721-6akm99kxn</odePageId>
+      <odeBlockId>block-1779634234729-7y87grk9w</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779634232721-6akm99kxn</odePageId>
+          <odeBlockId>block-1779634234729-7y87grk9w</odeBlockId>
+          <odeIdeviceId>idevice-1779634234728-kexb4n082</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://docs.google.com/document/d/1juRiMu3Fn4neB9qWthLJpqV49-q5rdHoiuYetyW6xcc/edit?usp=sharing" title="">GUÍA DIDÁCTICA</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779634234728-kexb4n082","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://docs.google.com/document/d/1juRiMu3Fn4neB9qWthLJpqV49-q5rdHoiuYetyW6xcc/edit?usp=sharing\" title=\"\">GUÍA DIDÁCTICA</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779623603896-28hmeho0f</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>DESCRIPCIÓN PRODUCTO FINAL </pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>DESCRIPCIÓN PRODUCTO FINAL </value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779623603896-28hmeho0f</odePageId>
+      <odeBlockId>block-1779623697411-mheg36b55</odeBlockId>
+      <blockName>DESCRIPCIÓN PRODUCTO FINAL</blockName>
+      <iconName>guide</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779623603896-28hmeho0f</odePageId>
+          <odeBlockId>block-1779623697411-mheg36b55</odeBlockId>
+          <odeIdeviceId>idevice-1779623697409-ubaj20p83</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Hola a todos/as,</p>
+<p>Mi propuesta está pensada para  2º de Bachillerato, en la que el producto final se presenta mediante una exposición realizada con Canva, que también sirve de base para la defensa oral.</p>
+<p>He elegido Canva porque ayuda a organizar la información de forma clara y sencilla, algo clave en este nivel, donde tienen que aprender a explicar ideas complejas sin perderse ni dar rodeos.</p>
+<p>También es una herramienta muy intuitiva, lo que permite que el alumnado se centre en lo importante (entender, seleccionar y explicar bien el contenido), sin distraerse con aspectos técnicos.</p>
+<p>Otro punto fuerte es que permite apoyarse en imágenes, mapas o gráficos, lo que en Geografía resulta muy útil para comprender mejor lo que están trabajando y hacerlo más visual.</p>
+<p>Además, favorece el trabajo colaborativo online, ya que varios alumnos pueden editar el mismo documento al mismo tiempo, lo que facilita la organización, el reparto de tareas y la coordinación sin necesidad de estar siempre juntos.</p>
+<p>En resumen, uso Canva porque les ayuda a ordenar mejor sus ideas, trabajar con más claridad, colaborar de forma sencilla y presentar un resultado cuidado sin complicaciones innecesarias.</p>
+<p>Por añadir una idea más, también considero importante destacar que este tipo de propuesta es especialmente viable en el contexto actual de los centros educativos. En la mayoría de los casos, no se requieren recursos complejos ni específicos, ya que basta con disponer de equipo informático y conexión a internet, algo que hoy en día está bastante generalizado en los institutos.</p>
+<p>Esto facilita mucho su puesta en práctica, porque no depende de medios extraordinarios y puede integrarse con normalidad en el trabajo diario del aula.</p>
+<p>Un saludo.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779623697409-ubaj20p83","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Hola a todos/as,</p>\n<p>Mi propuesta está pensada para  2º de Bachillerato, en la que el producto final se presenta mediante una exposición realizada con Canva, que también sirve de base para la defensa oral.</p>\n<p>He elegido Canva porque ayuda a organizar la información de forma clara y sencilla, algo clave en este nivel, donde tienen que aprender a explicar ideas complejas sin perderse ni dar rodeos.</p>\n<p>También es una herramienta muy intuitiva, lo que permite que el alumnado se centre en lo importante (entender, seleccionar y explicar bien el contenido), sin distraerse con aspectos técnicos.</p>\n<p>Otro punto fuerte es que permite apoyarse en imágenes, mapas o gráficos, lo que en Geografía resulta muy útil para comprender mejor lo que están trabajando y hacerlo más visual.</p>\n<p>Además, favorece el trabajo colaborativo online, ya que varios alumnos pueden editar el mismo documento al mismo tiempo, lo que facilita la organización, el reparto de tareas y la coordinación sin necesidad de estar siempre juntos.</p>\n<p>En resumen, uso Canva porque les ayuda a ordenar mejor sus ideas, trabajar con más claridad, colaborar de forma sencilla y presentar un resultado cuidado sin complicaciones innecesarias.</p>\n<p>Por añadir una idea más, también considero importante destacar que este tipo de propuesta es especialmente viable en el contexto actual de los centros educativos. En la mayoría de los casos, no se requieren recursos complejos ni específicos, ya que basta con disponer de equipo informático y conexión a internet, algo que hoy en día está bastante generalizado en los institutos.</p>\n<p>Esto facilita mucho su puesta en práctica, porque no depende de medios extraordinarios y puede integrarse con normalidad en el trabajo diario del aula.</p>\n<p>Un saludo.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779623880976-xgk1zfyfg</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>HERRAMIENTAS DE CURACIÓN DE CONTENIDOS</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>HERRAMIENTAS DE CURACIÓN DE CONTENIDOS</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779623880976-xgk1zfyfg</odePageId>
+      <odeBlockId>block-1779623945537-x1hndaaf3</odeBlockId>
+      <blockName>HERRAMIENTAS DE CURACIÓN DE CONTENIDOS</blockName>
+      <iconName>arts</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779623880976-xgk1zfyfg</odePageId>
+          <odeBlockId>block-1779623945537-x1hndaaf3</odeBlockId>
+          <odeIdeviceId>idevice-1779623945535-i0cvcojj2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://padlet.com/antonioluispuchelorente/recursos-para-el-trabajo-de-geografia-2-bachillerato-byc4hink36rz4ttw/slideshow?locale=es" title="">PRIMERA PARTE DE LA TAREA</a></p>
+<p><a href="https://antonio-luis-puche-lorente.symbaloo.com/home/mix/13eOcXLJUF" title="">SEGUNDA PARTE DE LA TAREA</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779623945535-i0cvcojj2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://padlet.com/antonioluispuchelorente/recursos-para-el-trabajo-de-geografia-2-bachillerato-byc4hink36rz4ttw/slideshow?locale=es\" title=\"\">PRIMERA PARTE DE LA TAREA</a></p>\n<p><a href=\"https://antonio-luis-puche-lorente.symbaloo.com/home/mix/13eOcXLJUF\" title=\"\">SEGUNDA PARTE DE LA TAREA</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779624164527-r9fa4h8rs</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>LÍNEA TEMPORAL DE LAS ACTIVIDADES Y TAREAS</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>LÍNEA TEMPORAL DE LAS ACTIVIDADES Y TAREAS</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779624164527-r9fa4h8rs</odePageId>
+      <odeBlockId>block-1779624210607-xjjvip21h</odeBlockId>
+      <blockName>LÍNEA TEMPORAL DE LAS ACTIVIDADES Y TAREAS</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779624164527-r9fa4h8rs</odePageId>
+          <odeBlockId>block-1779624210607-xjjvip21h</odeBlockId>
+          <odeIdeviceId>idevice-1779624210606-0k65igzc5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://padlet.com/antonioluispuchelorente/tarea-7-u3qwd7rhorosfjtm/slideshow?locale=es" title="">LÍNEA TEMPORAL DE LAS ACTIVIDADES Y TAREAS</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779624210606-0k65igzc5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://padlet.com/antonioluispuchelorente/tarea-7-u3qwd7rhorosfjtm/slideshow?locale=es\" title=\"\">LÍNEA TEMPORAL DE LAS ACTIVIDADES Y TAREAS</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779624315518-q2luf2x2q</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>CRITERIOS DE EVALUACIÓN</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CRITERIOS DE EVALUACIÓN</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779624315518-q2luf2x2q</odePageId>
+      <odeBlockId>block-1779624355311-ux9noaxas</odeBlockId>
+      <blockName>CRITERIOS DE EVALUACIÓN</blockName>
+      <iconName>reflection</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779624315518-q2luf2x2q</odePageId>
+          <odeBlockId>block-1779624355311-ux9noaxas</odeBlockId>
+          <odeIdeviceId>idevice-1779624355309-k2ylfgrub</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://docs.google.com/document/d/1ThDuwLZNkL9ja_vObujOyR3jzNEBEPJ0cc4iJw4DsY0/edit?usp=sharing" title="">CRITERIOS DE EVALUACIÓN</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779624355309-k2ylfgrub","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://docs.google.com/document/d/1ThDuwLZNkL9ja_vObujOyR3jzNEBEPJ0cc4iJw4DsY0/edit?usp=sharing\" title=\"\">CRITERIOS DE EVALUACIÓN</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779624449742-r46kupm0o</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>INSTRUMENTOS DE EVALUACIÓN</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>INSTRUMENTOS DE EVALUACIÓN</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779624449742-r46kupm0o</odePageId>
+      <odeBlockId>block-1779624452839-zvpw0j2tk</odeBlockId>
+      <blockName>INSTRUMENTOS DE EVALUACIÓN</blockName>
+      <iconName>interactive</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779624449742-r46kupm0o</odePageId>
+          <odeBlockId>block-1779624452839-zvpw0j2tk</odeBlockId>
+          <odeIdeviceId>idevice-1779624452837-aw6wpcrqh</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://docs.google.com/document/d/1SJ3NCjE6KPJX6aXVaoDznfrH-hbelKb7l-OFE1SsdJo/edit?usp=sharing" title="">DIANA</a></p>
+<p><a href="https://docs.google.com/document/d/1yvsL1wgWduFtCa-_nHOgTs406wxzOhGFtAS-Txbkn90/edit?usp=sharing" title="">RÚBRICA</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779624452837-aw6wpcrqh","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://docs.google.com/document/d/1SJ3NCjE6KPJX6aXVaoDznfrH-hbelKb7l-OFE1SsdJo/edit?usp=sharing\" title=\"\">DIANA</a></p>\n<p><a href=\"https://docs.google.com/document/d/1yvsL1wgWduFtCa-_nHOgTs406wxzOhGFtAS-Txbkn90/edit?usp=sharing\" title=\"\">RÚBRICA</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779632801854-irl1tl2ml</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>NODO FINAL</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>NODO FINAL</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779632801854-irl1tl2ml</odePageId>
+      <odeBlockId>block-1779632811398-m3yfcovzg</odeBlockId>
+      <blockName>NODO FINAL</blockName>
+      <iconName>interactive</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779632801854-irl1tl2ml</odePageId>
+          <odeBlockId>block-1779632811398-m3yfcovzg</odeBlockId>
+          <odeIdeviceId>idevice-1779632811397-nlip12c39</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Autoría:<br />Antonio Luis Puche Lorente</p>
+<p>Descripción del proyecto:<br />Situación de aprendizaje dirigida a alumnado de 2.º de Bachillerato para trabajar contenidos de Geografía de España mediante metodologías activas y herramientas digitales.</p>
+<p>Licencia de uso:<br />Creative Commons. Material elaborado con fines educativos. Uso permitido para docencia y actividades educativas sin fines comerciales.</p>
+<p>Descarga del archivo editable:<br title="producto-final (5).elpx" /><a href="{{context_path}}/content/resources/producto-final (5).elpx" title="producto-final (5).elpx">producto-final (5).elpx</a><br /></p>
+<p><img src="{{context_path}}/content/resources/producto-final (5).elpx" title="Producto final" alt="" /></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779632811397-nlip12c39","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Autoría:<br />Antonio Luis Puche Lorente</p>\n<p>Descripción del proyecto:<br />Situación de aprendizaje dirigida a alumnado de 2.º de Bachillerato para trabajar contenidos de Geografía de España mediante metodologías activas y herramientas digitales.</p>\n<p>Licencia de uso:<br />Creative Commons. Material elaborado con fines educativos. Uso permitido para docencia y actividades educativas sin fines comerciales.</p>\n<p>Descarga del archivo editable:<br title=\"producto-final (5).elpx\" /><a href=\"{{context_path}}/content/resources/producto-final (5).elpx\" title=\"producto-final (5).elpx\">producto-final (5).elpx</a><br /></p>\n<p><img src=\"{{context_path}}/content/resources/producto-final (5).elpx\" title=\"Producto final\" alt=\"\" /></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
